@@ -1,5 +1,7 @@
 # @neitherai/mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stonianua-neither-mcp-d28456da/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stonianua-neither-mcp-d28456da)
+
 **Get your key:** [https://www.neither.online/start/?product=dev&utm_source=npm](https://www.neither.online/start/?product=dev&utm_source=npm)
 
 Stdio MCP server for Cursor and Claude Desktop. Connects to Neither decision memory with cited provenance — not anonymous text chunks.
